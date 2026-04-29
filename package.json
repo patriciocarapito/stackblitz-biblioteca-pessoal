@@ -1,0 +1,13 @@
+{
+  "name": "biblioteca-pessoal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "postinstall": "node -e \"console.log('Dependências instaladas com sucesso. Projeto pronto para executar com npm start.')\""
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "lowdb": "^7.0.1"
+  }
+}

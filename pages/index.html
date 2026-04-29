@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biblioteca Pessoal</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="app-container">
+      <header class="app-header">
+        <p class="eyebrow">Projeto Fullstack</p>
+        <h1>Biblioteca Pessoal</h1>
+        <p class="app-description">
+          Gere a tua coleção pessoal de livros de forma simples.
+        </p>
+      </header>
+
+      <section class="content-grid">
+        <section class="card form-card" aria-labelledby="form-title">
+          <h2 id="form-title">Adicionar livro</h2>
+
+          <form id="book-form" novalidate>
+            <input type="hidden" id="book-id" />
+
+            <div class="form-group">
+              <label for="title">Título *</label>
+              <input
+                type="text"
+                id="title"
+                name="title"
+                placeholder="Ex.: 1984"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="author">Autor *</label>
+              <input
+                type="text"
+                id="author"
+                name="author"
+                placeholder="Ex.: George Orwell"
+                required
+              />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="year">Ano</label>
+                <input
+                  type="number"
+                  id="year"
+                  name="year"
+                  placeholder="Ex.: 1949"
+                  min="1"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="genre">Género</label>
+                <input
+                  type="text"
+                  id="genre"
+                  name="genre"
+                  placeholder="Ex.: Distopia"
+                />
+              </div>
+            </div>
+
+            <div id="message" class="message" role="status"></div>
+
+            <div class="form-actions">
+              <button type="submit" id="submit-button" class="button primary">
+                Guardar livro
+              </button>
+
+              <button
+                type="button"
+                id="cancel-button"
+                class="button secondary hidden"
+              >
+                Cancelar edição
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <section class="card list-card" aria-labelledby="list-title">
+          <div class="list-header">
+            <div>
+              <h2 id="list-title">Livros registados</h2>
+              <p id="book-counter">0 livros</p>
+            </div>
+          </div>
+
+          <div id="books-list" class="books-list">
+            <p class="empty-state">Ainda não existem livros registados.</p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
